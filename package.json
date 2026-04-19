@@ -1,0 +1,13 @@
+{
+  "name": "smart_circuit_lab_service",
+  "version": "1.0.0",
+  "description": "Smart Circuit Lab Service - User & Seller Dashboard E-commerce Web Application",
+  "scripts": {
+    "dev": "netlify dev",
+    "start": "netlify dev",
+    "build": "echo \"No build step required\""
+  },
+  "devDependencies": {
+    "netlify-cli": "^24.0.0"
+  }
+}

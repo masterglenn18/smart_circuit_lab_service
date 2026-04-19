@@ -1,0 +1,154 @@
+/*
+* Template Name: Telatak UI
+* Template Author: Glenn Mark T. Anduiza
+* Email: glenmark.ghl@gmail.com
+*/
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: var(--bs-font-sans-serif), sans-serif;
+}
+
+body {
+    background: var(--bs-white);
+}
+
+.hero {
+    display: flex;
+    align-items: stretch;
+    justify-content: space-between;
+    min-height: 100vh;
+    padding: 0 8%;
+    gap: 40px;
+    margin-top: 40px;
+}
+
+.content {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    padding-top: 15%;
+    color: var(--bs-black);
+    max-width: 500px;
+    text-shadow: 0 2px 8px rgba(0, 0, 0, 0.4);
+}
+
+
+.content h1 {
+    font-size: 2.75rem;
+    font-weight: 700;
+    margin-bottom: 20px;
+    color: #222;
+}
+
+.content p {
+    font-size: 1.1rem;
+    margin-bottom: 30px;
+    color: #555;
+    max-width: 500px;
+}
+
+.content button {
+    padding: 14px 32px;
+    border: none;
+    color: var(--bs-white);
+    background-color: var(--bs-maroon);
+    border-color: var(--bs-maroon);
+    font-size: 1rem;
+    font-weight: 700;
+    cursor: pointer;
+    width: 250px;
+}
+
+.content button:hover {
+    color: var(--bs-white);
+    background: var(--bs-maroon);
+}
+
+/* Carousel */
+.carousel {
+    left: 10%;
+    flex: 1;
+    height: 100vh;
+    overflow: hidden;
+    max-width: 50%;
+}
+
+.slides {
+    display: flex;
+    height: 100%;
+    transition: transform 0.6s ease;
+}
+
+.slides img {
+    left: 5%;
+    width: 100%;
+    height: 100%;
+    min-width: 100%;
+    object-fit: contain;
+    object-position: center;
+}
+
+.slides img.active {
+    opacity: 1;
+    filter: blur(0);
+    z-index: 2;
+}
+
+.diffuse {
+    opacity: 0;
+    filter: blur(3px);
+    transition: opacity 1s ease, filter 1s ease;
+}
+
+.diffuse.aos-animate {
+    opacity: 1;
+    filter: blur(0);
+}
+
+@media (max-width: 900px) {
+    .hero {
+        flex-direction: column;
+        padding: 0;
+    }
+
+    .carousel {
+        left: 0%;
+        width: 100%;
+        height: 35vh;
+        max-width: none;
+        margin-top: -25px;
+    }
+
+    .slides,
+    .slides img {
+        width: 100%;
+        height: 100%;
+        object-fit: contain;
+        object-position: center;
+    }
+
+    .content {
+        padding: 32px 20px;
+        text-align: center;
+        justify-content: flex-start;
+    }
+
+    .content h1 {
+        font-size: 2.25rem;
+        font-weight: 600;
+    }
+
+    .content p {
+        margin: 0 auto 24px;
+        font-size: 0.9rem;
+    }
+
+    .content button {
+        display: block;
+        margin: 0 auto;
+    }
+}
